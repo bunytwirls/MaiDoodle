@@ -4,6 +4,8 @@ A small, hand-labeled dataset of **10 abstract doodles**, built and explored end
 
 This dataset was created by [Maimuna](https://github.com/bunytwirls) for personal use, mainly as a starting point for an "Image to Sound" project.
 
+![MaiDoodle samples](assets/MaiDoodle_samples.png)
+
 ![MaiDoodle class & color distribution](assets/class_label_and_color_distribution.png)
 
 ---
@@ -48,15 +50,16 @@ MaiDoodle is a personal-scale dataset created for experimenting with image to so
 
 ```
 MaiDoodle/
+├── assets/
+│   ├── class_label_and_color_distribution.png
+│   └── MaiDoodle_samples.png
 ├── dataset/
 │   ├── maidoodle.csv
 │   ├── maidoodle.json
 │   └── maidoodle.jsonl
-├── assets/
-│   └── class_label_and_color_distribution.png
+├── LICENSE.txt
 ├── MaiDoodle_Dataset_Builder.ipynb
-├── README.md
-└── LICENSE.txt
+└── README.md
 ```
 
 ## Schema
@@ -83,9 +86,9 @@ Any image dropped into `images/` without a matching entry in the notebook's `MAI
 
 | File | Why it exists |
 |---|---|
-| `maidoodle.json` |Readability; good for diffing in git and quick manual review |
-| `maidoodle.jsonl` | Streamable line-by-line; the format most ML data loaders (HF `datasets`, PyTorch, etc.) expect |
-| `maidoodle.csv` | Opens directly in Excel/Sheets/pandas for quick stats without any ML tooling |
+| `dataset/maidoodle.json` | Readable format for review, Git diffs, and quick manual inspection |
+| `dataset/maidoodle.jsonl` | One JSON record per line; useful for streaming and ML dataset loaders |
+| `dataset/maidoodle.csv` | Flat table format for Excel, Sheets, pandas, and quick analysis |
 
 All three are generated from the same in-memory records in `create_maidoodle()`, so they're guaranteed to stay in sync. Treat them as build artifacts, not hand-edited files.
 
@@ -94,7 +97,7 @@ All three are generated from the same in-memory records in `create_maidoodle()`,
 ```python
 import pandas as pd
 
-df = pd.read_csv("maidoodle.csv")
+df = pd.read_csv("dataset/maidoodle.csv")
 print(df.shape)
 df.head()
 ```
@@ -102,14 +105,14 @@ df.head()
 ```python
 import json
 
-with open("maidoodle.jsonl") as f:
+with open("dataset/maidoodle.jsonl") as f:
     records = [json.loads(line) for line in f]
 ```
 
 ```python
 # Hugging Face datasets
 from datasets import load_dataset
-ds = load_dataset("json", data_files="maidoodle.jsonl")
+ds = load_dataset("json", data_files="dataset/maidoodle.jsonl")
 ```
 
 ## How It Was Built
