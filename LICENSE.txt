@@ -1,0 +1,14 @@
+MaiDoodle Dataset License
+
+Copyright (c) 2026 Maimuna (@bunytwirls)
+
+All rights reserved.
+
+The MaiDoodle Dataset, including its images, metadata, annotations, and
+associated files, is a personal research and learning project.
+
+No permission is granted to use, copy, modify, distribute, publish, sell,
+or create derivative works from this dataset or any part of it without
+prior written permission from the copyright holder.
+
+The dataset is provided for documentation and reference purposes only.
