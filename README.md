@@ -117,7 +117,7 @@ ds = load_dataset("json", data_files="dataset/maidoodle.jsonl")
 
 ## How It Was Built
 
-1. 1. Add source images to an `images/` folder before running the notebook. The notebook supports `.png`, `.jpg`, `.jpeg`, `.webp`, and `.bmp` formats.
+1. Add source images to an `images/` folder before running the notebook. The notebook supports `.png`, `.jpg`, `.jpeg`, `.webp`, and `.bmp` formats.
 2. Fill in per-image metadata in the `MAIDOODLE_DATA` dict inside the notebook (filename → labels). Anything omitted falls back to `DEFAULTS`.
 3. Run `create_maidoodle()` — it scans `images/`, reads real pixel dimensions via Pillow, merges in the metadata, and writes out all three formats.
 4. Corrupt/unreadable images are skipped with a logged warning rather than crashing the build.
