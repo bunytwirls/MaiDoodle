@@ -1,0 +1,229 @@
+[
+    {
+        "id": 1,
+        "file_name": "doodle1.jpg",
+        "name": "doodle1",
+        "width": 256,
+        "height": 256,
+        "aspect_ratio": 1.0,
+        "file_size_bytes": 12408,
+        "class_label": "monochrome",
+        "tags": [
+            "swirly",
+            "stars",
+            "hand-drawn"
+        ],
+        "color": [
+            "pink"
+        ],
+        "caption": "shiny pink stars spinning around.",
+        "mood": "fun",
+        "style": "abstract",
+        "split": "train"
+    },
+    {
+        "id": 2,
+        "file_name": "doodle10.jpg",
+        "name": "doodle10",
+        "width": 256,
+        "height": 256,
+        "aspect_ratio": 1.0,
+        "file_size_bytes": 5105,
+        "class_label": "monochrome",
+        "tags": [
+            "swirly",
+            "sparkly",
+            "hand-drawn"
+        ],
+        "color": [
+            "pink"
+        ],
+        "caption": "a happy octopus.",
+        "mood": "happy",
+        "style": "abstract",
+        "split": "train"
+    },
+    {
+        "id": 3,
+        "file_name": "doodle2.jpg",
+        "name": "doodle2",
+        "width": 256,
+        "height": 256,
+        "aspect_ratio": 1.0,
+        "file_size_bytes": 15925,
+        "class_label": "monochrome",
+        "tags": [
+            "wavy",
+            "waves",
+            "hand-drawn"
+        ],
+        "color": [
+            "blue"
+        ],
+        "caption": "horizontal waves slowly moving forward.",
+        "mood": "calm",
+        "style": "abstract",
+        "split": "train"
+    },
+    {
+        "id": 4,
+        "file_name": "doodle3.jpg",
+        "name": "doodle3",
+        "width": 256,
+        "height": 256,
+        "aspect_ratio": 1.0,
+        "file_size_bytes": 17937,
+        "class_label": "monochrome",
+        "tags": [
+            "scalloped",
+            "mountains",
+            "hand-drawn"
+        ],
+        "color": [
+            "brown"
+        ],
+        "caption": "earthy peaks standing still.",
+        "mood": "serene",
+        "style": "abstract",
+        "split": "train"
+    },
+    {
+        "id": 5,
+        "file_name": "doodle4.jpg",
+        "name": "doodle4",
+        "width": 256,
+        "height": 256,
+        "aspect_ratio": 1.0,
+        "file_size_bytes": 13124,
+        "class_label": "monochrome",
+        "tags": [
+            "sweet",
+            "cupcake",
+            "hand-drawn"
+        ],
+        "color": [
+            "pink"
+        ],
+        "caption": "magical treat.",
+        "mood": "sweet",
+        "style": "abstract",
+        "split": "train"
+    },
+    {
+        "id": 6,
+        "file_name": "doodle5.jpg",
+        "name": "doodle5",
+        "width": 256,
+        "height": 256,
+        "aspect_ratio": 1.0,
+        "file_size_bytes": 10708,
+        "class_label": "monochrome",
+        "tags": [
+            "sharp",
+            "target",
+            "bow-and-arrow",
+            "hand-drawn"
+        ],
+        "color": [
+            "brown"
+        ],
+        "caption": "perfect attack.",
+        "mood": "tense",
+        "style": "abstract",
+        "split": "train"
+    },
+    {
+        "id": 7,
+        "file_name": "doodle6.jpg",
+        "name": "doodle6",
+        "width": 256,
+        "height": 256,
+        "aspect_ratio": 1.0,
+        "file_size_bytes": 6432,
+        "class_label": "monochrome",
+        "tags": [
+            "clouds",
+            "rain",
+            "hand-drawn"
+        ],
+        "color": [
+            "blue"
+        ],
+        "caption": "cloudy with steady rain.",
+        "mood": "sad",
+        "style": "abstract",
+        "split": "train"
+    },
+    {
+        "id": 8,
+        "file_name": "doodle7.jpg",
+        "name": "doodle7",
+        "width": 256,
+        "height": 256,
+        "aspect_ratio": 1.0,
+        "file_size_bytes": 4292,
+        "class_label": "polychrome",
+        "tags": [
+            "vertical",
+            "arrows",
+            "hand-drawn"
+        ],
+        "color": [
+            "brown",
+            "blue",
+            "pink"
+        ],
+        "caption": "arrows shooting forward.",
+        "mood": "uncertain",
+        "style": "abstract",
+        "split": "train"
+    },
+    {
+        "id": 9,
+        "file_name": "doodle8.jpg",
+        "name": "doodle8",
+        "width": 256,
+        "height": 256,
+        "aspect_ratio": 1.0,
+        "file_size_bytes": 5266,
+        "class_label": "polychrome",
+        "tags": [
+            "stick-figures",
+            "sparkles",
+            "hand-drawn"
+        ],
+        "color": [
+            "brown",
+            "blue",
+            "pink"
+        ],
+        "caption": "a gathering.",
+        "mood": "joyous",
+        "style": "abstract",
+        "split": "train"
+    },
+    {
+        "id": 10,
+        "file_name": "doodle9.jpg",
+        "name": "doodle9",
+        "width": 256,
+        "height": 256,
+        "aspect_ratio": 1.0,
+        "file_size_bytes": 8001,
+        "class_label": "polychrome",
+        "tags": [
+            "hurricane",
+            "house",
+            "hand-drawn"
+        ],
+        "color": [
+            "brown",
+            "blue",
+            "pink"
+        ],
+        "caption": "before the storm hits.",
+        "mood": "ominous",
+        "style": "abstract",
+        "split": "train"
+    }
+]

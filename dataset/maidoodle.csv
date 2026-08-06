@@ -1,0 +1,11 @@
+id,file_name,name,width,height,aspect_ratio,file_size_bytes,class_label,tags,color,caption,mood,style,split
+1,doodle1.jpg,doodle1,256,256,1.0,12408,monochrome,"swirly, stars, hand-drawn",pink,shiny pink stars spinning around.,fun,abstract,train
+2,doodle10.jpg,doodle10,256,256,1.0,5105,monochrome,"swirly, sparkly, hand-drawn",pink,a happy octopus.,happy,abstract,train
+3,doodle2.jpg,doodle2,256,256,1.0,15925,monochrome,"wavy, waves, hand-drawn",blue,horizontal waves slowly moving forward.,calm,abstract,train
+4,doodle3.jpg,doodle3,256,256,1.0,17937,monochrome,"scalloped, mountains, hand-drawn",brown,earthy peaks standing still.,serene,abstract,train
+5,doodle4.jpg,doodle4,256,256,1.0,13124,monochrome,"sweet, cupcake, hand-drawn",pink,magical treat.,sweet,abstract,train
+6,doodle5.jpg,doodle5,256,256,1.0,10708,monochrome,"sharp, target, bow-and-arrow, hand-drawn",brown,perfect attack.,tense,abstract,train
+7,doodle6.jpg,doodle6,256,256,1.0,6432,monochrome,"clouds, rain, hand-drawn",blue,cloudy with steady rain.,sad,abstract,train
+8,doodle7.jpg,doodle7,256,256,1.0,4292,polychrome,"vertical, arrows, hand-drawn","brown, blue, pink",arrows shooting forward.,uncertain,abstract,train
+9,doodle8.jpg,doodle8,256,256,1.0,5266,polychrome,"stick-figures, sparkles, hand-drawn","brown, blue, pink",a gathering.,joyous,abstract,train
+10,doodle9.jpg,doodle9,256,256,1.0,8001,polychrome,"hurricane, house, hand-drawn","brown, blue, pink",before the storm hits.,ominous,abstract,train
